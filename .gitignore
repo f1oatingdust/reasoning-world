@@ -1,0 +1,24 @@
+# 白名单式忽略：仓库只保留源码与文本资料
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/*.py
+!/*.md
+!/web/
+!/legacy/
+!/corpus/
+!/historical_exam/
+!/docs/
+
+# 测试与运行产物：一律不跟踪
+__pycache__/
+*.pyc
+*.log
+*.png
+server.log
+audit_*
+validation*.json
+
+# 评测参考答案：不随公开仓库发布
+historical_answers/
